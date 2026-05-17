@@ -1,0 +1,6 @@
+source,destination,expected,actual,result
+h1,h3,reachable,reachable,PASS
+h2,h4,reachable,reachable,PASS
+h1,h2,blocked,blocked,PASS
+h1,h4,blocked,blocked,PASS
+h2,h3,blocked,blocked,PASS

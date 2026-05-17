@@ -1,0 +1,7 @@
+# Packet captures and generated artifacts can get large.
+# Keep directories tracked with .gitkeep, but commit selected evidence intentionally.
+*.tmp
+*.log
+__pycache__/
+.DS_Store
+

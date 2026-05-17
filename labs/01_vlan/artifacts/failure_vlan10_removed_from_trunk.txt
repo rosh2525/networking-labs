@@ -1,0 +1,24 @@
+Failure case: remove VLAN 10 from s1 trunk
+
+Expected:
+- h1 -> h3 should fail because VLAN 10 cannot cross trunk.
+- h2 -> h4 should still pass because VLAN 20 remains allowed.
+
+Observed h1 -> h3 reachable: False
+Observed h2 -> h4 reachable: True
+
+===== h1 -> h3 after VLAN 10 removed =====
+PING 10.0.10.2 (10.0.10.2) 56(84) bytes of data.
+
+--- 10.0.10.2 ping statistics ---
+2 packets transmitted, 0 received, 100% packet loss, time 1060ms
+
+
+===== h2 -> h4 after VLAN 10 removed =====
+PING 10.0.20.2 (10.0.20.2) 56(84) bytes of data.
+64 bytes from 10.0.20.2: icmp_seq=1 ttl=64 time=0.144 ms
+64 bytes from 10.0.20.2: icmp_seq=2 ttl=64 time=0.356 ms
+
+--- 10.0.20.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1040ms
+rtt min/avg/max/mdev = 0.144/0.250/0.356/0.106 ms

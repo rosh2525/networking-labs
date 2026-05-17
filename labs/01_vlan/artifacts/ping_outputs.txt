@@ -1,0 +1,30 @@
+===== h1 -> h3 (10.0.10.2) =====
+PING 10.0.10.2 (10.0.10.2) 56(84) bytes of data.
+64 bytes from 10.0.10.2: icmp_seq=1 ttl=64 time=1.44 ms
+
+--- 10.0.10.2 ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 1.442/1.442/1.442/0.000 ms
+
+
+===== h2 -> h4 (10.0.20.2) =====
+PING 10.0.20.2 (10.0.20.2) 56(84) bytes of data.
+64 bytes from 10.0.20.2: icmp_seq=1 ttl=64 time=2.67 ms
+64 bytes from 10.0.20.2: icmp_seq=2 ttl=64 time=0.113 ms
+
+--- 10.0.20.2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1004ms
+rtt min/avg/max/mdev = 0.113/1.390/2.668/1.277 ms
+
+
+===== h1 -> h2 (10.0.20.1) =====
+ping: connect: Network is unreachable
+
+
+===== h1 -> h4 (10.0.20.2) =====
+ping: connect: Network is unreachable
+
+
+===== h2 -> h3 (10.0.10.2) =====
+ping: connect: Network is unreachable
+

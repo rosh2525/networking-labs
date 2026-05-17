@@ -1,0 +1,30 @@
+ed141d28-32df-44e4-a4e3-4bbbc990f07c
+    Bridge s1
+        fail_mode: standalone
+        Port s1
+            Interface s1
+                type: internal
+        Port s1-eth1
+            tag: 10
+            Interface s1-eth1
+        Port s1-eth3
+            trunks: [10, 20]
+            Interface s1-eth3
+        Port s1-eth2
+            tag: 20
+            Interface s1-eth2
+    Bridge s2
+        fail_mode: standalone
+        Port s2-eth2
+            tag: 20
+            Interface s2-eth2
+        Port s2-eth1
+            tag: 10
+            Interface s2-eth1
+        Port s2
+            Interface s2
+                type: internal
+        Port s2-eth3
+            trunks: [10, 20]
+            Interface s2-eth3
+    ovs_version: "3.6.0"
